@@ -194,6 +194,21 @@
         padding: var(--card-padding);
         border: 2px solid var(--color-border);
         border-radius: var(--radius-large);
+
+        container-type: inline-size;
+        container-name: dog-card;
+    }
+
+    .dog-details {
+        display: block;
+    }
+
+    @container dog-card (min-width: 20rem) {
+        .dog-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-medium);
+        }
     }
 
     .dog-image-placeholder {
