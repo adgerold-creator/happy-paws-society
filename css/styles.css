@@ -77,12 +77,14 @@
 
     /* Page structure, grids, and responsive layouts */
     main {
-        width: min(100% - 2rem, 1200px);
+        inline-size: min(100% - 2rem, 75rem);
         margin-inline: auto;
     }
 
     main section {
-        margin-block: var(--space-extra-large);
+        margin-block: clamp(var(--space-large),
+                4vw,
+                var(--space-extra-large));
     }
 
     /* Header layout */
@@ -108,7 +110,7 @@
     /* Homepage hero */
     .hero {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
         align-items: center;
         gap: var(--space-large);
     }
@@ -116,7 +118,7 @@
     /* Dog card layout */
     .dog-grid {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
         gap: var(--space-medium);
     }
 
