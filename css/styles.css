@@ -305,6 +305,24 @@
 
 @layer overrides {
     /* Intentional exceptions */
+
+    /* Increased contrast preference */
+    @media (prefers-contrast: more) {
+        :root {
+            --color-text: #000000;
+            --color-primary: #145451;
+            --color-border: #555555;
+            --color-focus: #000000;
+        }
+
+        .dog-card {
+            border-width: 3px;
+        }
+
+        a:focus-visible {
+            outline-width: 4px;
+        }
+    }
 }
 
 
