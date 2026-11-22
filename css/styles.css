@@ -128,21 +128,18 @@
         text-align: center;
     }
 
-    /* Tablet layout */
-    @media (max-width: 900px) {
-        .dog-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-    }
-
     /* Mobile layout */
-    @media (max-width: 600px) {
+    @media (max-width: 800px) {
         .hero {
             grid-template-columns: 1fr;
         }
 
-        .dog-grid {
-            grid-template-columns: 1fr;
+        /* Stack header on narrower screens */
+        @media (max-width: 600px) {
+            .site-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
         }
 
         .site-header {
@@ -199,6 +196,16 @@
 
         container-type: inline-size;
         container-name: dog-card;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+    }
+
+    @supports (grid-template-rows: subgrid) {
+        .dog-card {
+            grid-row: span 4;
+            grid-template-rows: subgrid;
+        }
     }
 
     .dog-details {
@@ -217,6 +224,8 @@
         background-color: var(--color-highlight);
         border-radius: var(--radius-medium);
         aspect-ratio: 4 / 3;
+        inline-size: 100%;
+        align-self: start;
     }
 
     /* Adoption callout */
