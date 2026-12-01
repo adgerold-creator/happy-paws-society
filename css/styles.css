@@ -1,5 +1,22 @@
 @layer reset, base, layout, components, utilities, states, overrides;
 
+/* Locally hosted Nunito fonts */
+@font-face {
+    font-family: "Nunito";
+    src: url("../fonts/Nunito-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Nunito";
+    src: url("../fonts/Nunito-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 @layer reset {
 
     *,
@@ -32,10 +49,11 @@
 
         /* Typography */
         --font-body: Arial, Helvetica, sans-serif;
-        --font-heading: Arial, Helvetica, sans-serif;
+        --font-heading: "Nunito", Arial, sans-serif;
 
         --font-size-base: 1rem;
-        --font-size-heading: 2rem;
+        --font-size-heading: clamp(1.75rem, 3vw, 2.25rem);
+        --text-measure: 68ch;
 
         /* Spacing */
         --space-small: 0.5rem;
@@ -66,6 +84,11 @@
 
     h1 {
         font-size: var(--font-size-heading);
+    }
+
+    /* Keep longer paragraphs comfortable to read */
+    main p {
+        max-width: var(--text-measure);
     }
 
     a {
@@ -154,8 +177,9 @@
     /* Navigation, buttons, dog cards, footer, etc. */
     /* Website logo */
     .site-logo {
+        font-family: var(--font-heading);
         font-size: 1.5rem;
-        font-weight: bold;
+        font-weight: 700;
         color: var(--color-primary);
     }
 
@@ -251,6 +275,15 @@
         max-width: 600px;
         height: auto;
         border-radius: var(--radius-large);
+    }
+
+    /* Decorative paw icon */
+    .paw-icon {
+        display: inline-block;
+        width: 32px;
+        height: 32px;
+        vertical-align: middle;
+        margin-right: 0.5rem;
     }
 
     /* Adoption callout */
