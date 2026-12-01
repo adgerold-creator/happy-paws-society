@@ -184,6 +184,13 @@
         font-weight: bold;
     }
 
+    /* Homepage hero image */
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        border-radius: var(--radius-large);
+    }
+
     /* Dog cards */
     .dog-card {
         --card-background: var(--color-surface);
@@ -226,6 +233,15 @@
         aspect-ratio: 4 / 3;
         inline-size: 100%;
         align-self: start;
+    }
+
+    /* Dog profile photos */
+    .dog-photo {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: var(--radius-medium);
     }
 
     /* Adoption callout */
