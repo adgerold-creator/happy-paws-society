@@ -244,6 +244,15 @@
         border-radius: var(--radius-medium);
     }
 
+    /* Supporting photos */
+    .support-photo {
+        display: block;
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        border-radius: var(--radius-large);
+    }
+
     /* Adoption callout */
     .adoption-callout {
         background-color: var(--color-highlight);
