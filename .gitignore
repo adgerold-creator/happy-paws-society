@@ -1,0 +1,3 @@
+# Keep source images and unused stock artwork out of the repository
+/images/*.jpeg
+/images/*.ai
