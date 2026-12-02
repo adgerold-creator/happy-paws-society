@@ -38,6 +38,43 @@
                 images/optimized/shelter-volunteer-1280.jpeg 1280w"
                 sizes="(max-width: 800px) calc(100vw - 2rem), 600px" width="640" height="349"
                 alt="Volunteer wearing a purple shirt petting a brown dog on the grass." loading="lazy">
+
+            <h3>Volunteer Interest Form</h3>
+            <p>Interested in volunteering? Fill out the form below and let us know how you'd like to help!</p>
+            <p>Fields marked with * are required.</p>
+
+            <form class="volunteer-form">
+                <div class="form-field">
+                    <label for="volunteer-name">Full Name *</label>
+                    <input type="text" id="volunteer-name" name="volunteer-name" autocomplete="name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="volunteer-email">Email Address *</label>
+                    <input type="email" id="volunteer-email" name="volunteer-email" autocomplete="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="volunteer-interest">How would you like to help?</label>
+                    <select id="volunteer-interest" name="volunteer-interest">
+                        <option value="">Select an interest</option>
+                        <option value="dog-care">Caring for Dogs</option>
+                        <option value="dog-walking">Walking Dogs</option>
+                        <option value="events">Events and Fundraising</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="volunteer-message">Anything else you'd like us to know? (Optional)</label>
+                    <textarea id="volunteer-message" name="volunteer-message" rows="4"></textarea>
+                </div>
+
+                <button type="submit">Submit Interest (Demo)</button>
+                <p class="form-note">This is a demonstration form for a student project. Information entered here is not
+                    sent to the shelter.</p>
+            </form>
+
         </section>
 
         <section class="foster">
