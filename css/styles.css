@@ -424,6 +424,16 @@
         color: var(--color-text);
     }
 
+    /* Volunteer button interactions */
+    .volunteer-form button:hover {
+        background-color: var(--color-primary);
+        color: #ffffff;
+    }
+
+    .volunteer-form button:active {
+        transform: translateY(1px);
+    }
+
     /* Keyboard focus */
     a:focus-visible {
         outline: 3px solid var(--color-focus);
